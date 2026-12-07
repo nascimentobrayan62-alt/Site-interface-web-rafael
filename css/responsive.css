@@ -1,0 +1,2 @@
+@media(max-width:800px){.two,.vs{grid-template-columns:1fr}.ctrls.row{flex-direction:column}
+#burger{display:inline-block}#menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg2);padding:14px}#menu.open{display:flex}.wrap{padding:50px 16px}.float{display:none}}

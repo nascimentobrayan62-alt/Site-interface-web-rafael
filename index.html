@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desenvolvimento de Interface Web — Portfólio</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div id="progress"></div>
+<header class="nav"><a href="#inicio" class="logo">&lt;/web&gt;</a><nav id="menu">
+<a href="#sobre">Sobre</a><a href="#html">HTML</a><a href="#css">CSS</a><a href="#svg">SVG</a><a href="#animacoes">Animações</a><a href="#frontend">Frontend</a><a href="#vscode">VS Code</a><a href="#github">GitHub</a><a href="#localhost">Localhost</a><a href="#formspree">Formspree</a><a href="#backend">Backend</a><a href="#integracao">Integração</a><a href="#conclusao">Conclusão</a></nav>
+<button id="theme" class="btn sm" aria-label="Alternar tema">◐</button><button id="burger" class="btn sm">☰</button></header>
+
+<section id="inicio" class="hero"><div class="wrap two">
+<div class="reveal"><span class="tag">Técnico em Informática</span>
+<h1>DESENVOLVIMENTO DE <span class="grad">INTERFACE WEB</span></h1>
+<p class="lead">Da estrutura ao movimento: uma jornada prática pelo universo do desenvolvimento web.</p>
+<p>Explore os conhecimentos, ferramentas e tecnologias que aprendi e coloquei em prática durante a disciplina de Desenvolvimento de Interface Web.</p>
+<a class="btn primary" href="#animacoes">Explorar projetos</a> <a class="btn" href="#sobre">Conhecer o aprendizado</a></div>
+<div class="screen reveal"><div class="dots"><i></i><i></i><i></i></div><pre><code id="typed"></code></pre>
+<span class="float f1">&lt;html&gt;</span><span class="float f2">{ css }</span><span class="float f3">&lt;svg&gt;</span>
+<svg class="geo" viewBox="0 0 100 100"><circle class="spin" cx="50" cy="50" r="40" fill="none" stroke="#00D5FF" stroke-dasharray="8 6"/><rect class="pulse" x="35" y="35" width="30" height="30" fill="#9065FF"/></svg></div></div>
+<canvas id="particles"></canvas></section>
+
+<section class="wrap"><h2>Navegação rápida</h2><div class="grid" id="quick"></div></section>
+
+<section id="sobre" class="wrap reveal"><h2>O que aprendi durante essa jornada?</h2>
+<p>A disciplina mostrou que, por trás de uma página simples, várias tecnologias trabalham juntas: da interface visual à lógica e ao processamento de informações. Aprendi a criar, estruturar, estilizar e testar páginas e aplicações web.</p>
+<div class="timeline" id="timeline"></div></section>
+
+<section id="html" class="wrap reveal"><h2>HTML — Construindo a estrutura</h2>
+<p>HTML (HyperText Markup Language) é a linguagem de marcação que estrutura o conteúdo. Principais elementos: <b>html</b> (raiz), <b>head</b> (metadados), <b>title</b> (título da aba), <b>body</b> (conteúdo visível), <b>h1–h6</b> (títulos), <b>p</b> (parágrafos), <b>img</b> (imagens), <b>a</b> (links), <b>div</b> (agrupamento) e <b>form</b> (formulários).</p>
+<div class="two"><div class="card"><h3>Clique nas partes da página</h3>
+<div class="mock" id="mock"><h1 data-tag="h1">Meu site</h1><p data-tag="p">Um parágrafo de exemplo.</p><img data-tag="img" alt="imagem" src="svg/logo.svg" width="60"><a data-tag="a" href="#html">Um link</a><form data-tag="form" onsubmit="return false"><input placeholder="campo"> <button data-tag="form">Enviar</button></form></div>
+<p id="tagInfo" class="info">Clique em um elemento…</p></div>
+<div class="card"><h3>Editor ao vivo</h3><textarea id="ed" spellcheck="false">&lt;h1&gt;Olá, mundo!&lt;/h1&gt;
+&lt;p&gt;Edite este texto e veja o resultado.&lt;/p&gt;
+&lt;a href="#"&gt;Meu link&lt;/a&gt;</textarea><div id="edOut" class="preview"></div></div></div>
+<div class="code"><button class="copy">Copiar</button><pre><code data-hl="html">&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR"&gt;
+  &lt;head&gt;&lt;meta charset="UTF-8"&gt;&lt;title&gt;Minha página&lt;/title&gt;&lt;/head&gt;
+  &lt;body&gt;&lt;h1&gt;Título&lt;/h1&gt;&lt;p&gt;Texto&lt;/p&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre></div></section>
+
+<section id="css" class="wrap reveal"><h2>CSS — Dando vida à estrutura</h2>
+<p>CSS controla cores, fontes, espaçamentos, bordas e posicionamento. Conceitos: <b>seletores</b> (p, .classe, #id), <b>propriedades e valores</b>, gradientes, tipografia, margin/padding, border/box-shadow, <b>Flexbox</b> (eixo único), <b>Grid</b> (linhas e colunas), <b>responsividade</b> (@media) e pseudo-classes como <b>:hover</b>. Um arquivo externo é ligado com <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.</p>
+<div class="two"><div class="card"><h3>Laboratório de CSS</h3><div id="lab" class="labcard">Cartão de exemplo</div>
+<div class="ctrls"><label>Fundo <input type="color" id="cBg" value="#3987ff"></label><label>Texto <input type="color" id="cFg" value="#ffffff"></label><label>Fonte <input type="range" id="cFs" min="12" max="32" value="18"></label><label>Borda <input type="range" id="cR" min="0" max="50" value="12"></label><label>Sombra <input type="range" id="cSh" min="0" max="40" value="15"></label><label>Padding <input type="range" id="cP" min="4" max="60" value="24"></label></div></div>
+<div class="card"><h3>Código gerado</h3><div class="code"><button class="copy">Copiar</button><pre><code id="labCode" data-hl="css"></code></pre></div>
+<h3>Hover</h3><button class="hoverdemo">Passe o mouse</button></div></div></section>
+
+<section id="svg" class="wrap reveal"><h2>SVG — Criando gráficos através de código</h2>
+<p>SVG (Scalable Vector Graphics) descreve imagens por fórmulas e formas: não perde qualidade ao ampliar, ao contrário de imagens rasterizadas (JPG/PNG), formadas por pixels. Formas: <b>circle</b>, <b>rect</b>, <b>line</b>, <b>ellipse</b>, <b>polygon</b>, <b>path</b>. Atributos: <b>fill</b> (preenchimento), <b>stroke</b> (contorno), <b>stroke-width</b>, <b>cx/cy</b> (centro), <b>x/y</b> (posição), <b>width/height</b>, <b>r</b> (raio).</p>
+<div class="card"><div class="tabs" id="shapeTabs"></div><div class="two"><div><svg id="shapeSvg" viewBox="0 0 200 200" class="stage"></svg><pre class="hidden code2"><code id="shapeCode" data-hl="html"></code></pre><button class="btn sm" id="toggleCode">Ver código</button> <button class="btn sm copy2">Copiar</button></div>
+<div class="ctrls"><p id="shapeInfo" class="info"></p><label>Preenchimento <input type="color" id="sFill" value="#3987ff"></label><label>Contorno <input type="color" id="sStroke" value="#00d5ff"></label><label>Tamanho <input type="range" id="sSize" min="20" max="90" value="50"></label><label>Espessura <input type="range" id="sW" min="0" max="12" value="4"></label><label>Posição X <input type="range" id="sX" min="-60" max="60" value="0"></label><label>Posição Y <input type="range" id="sY" min="-60" max="60" value="0"></label></div></div></div></section>
+
+<section id="animacoes" class="wrap reveal"><h2>Movimento e interatividade</h2>
+<p>Animações alteram propriedades como rotação (<code>rotate</code>), translação (<code>translate</code>), escala (<code>scale</code>) e cor ao longo do tempo. Com <code>@keyframes</code> definimos os quadros; <code>transition</code> suaviza mudanças de estado. Cada demonstração abaixo é real, com pausar e reiniciar.</p>
+<div class="grid" id="animGrid"></div>
+<div class="card"><h3>Experimente você mesmo</h3><div class="ctrls row"><label>Forma <select id="xShape"><option>circle</option><option>square</option><option>triangle</option></select></label><label>Animação <select id="xAnim"><option value="a-spin">Rotação</option><option value="a-move">Translação</option><option value="a-pulse">Escala</option><option value="a-color">Cor</option><option value="a-fade">Entrada/saída</option></select></label></div><div class="stagebox"><div id="xBox" class="shape a-spin"></div></div></div></section>
+
+<section id="frontend" class="wrap reveal"><h2>Frontend — A parte que você vê e utiliza</h2>
+<p>Frontend é a camada que interage diretamente com o usuário: botões, menus, formulários, cartões e elementos responsivos. Combina a estrutura <b>HTML</b>, a estilização <b>CSS</b> e a lógica de interação em <b>JavaScript</b> executada no navegador.</p>
+<div class="grid"><div class="card"><h3>Botão</h3><p id="fText">Texto original.</p><button class="btn" id="fBtn">Alterar texto</button></div>
+<div class="card"><h3>Contador</h3><div class="counter"><button class="btn sm" id="dec">−</button><b id="cnt">0</b><button class="btn sm" id="inc">+</button></div></div>
+<div class="card"><h3>Menu expansível</h3><button class="btn" id="acc">Abrir menu ▾</button><ul id="accList" class="hidden"><li>Item 1</li><li>Item 2</li><li>Item 3</li></ul></div>
+<div class="card"><h3>Formulário com validação</h3><form id="valForm" novalidate><input id="vEmail" placeholder="seu e-mail"><button class="btn primary">Validar</button><p id="vMsg" class="info"></p></form></div>
+<div class="card"><h3>Tema</h3><p>Alterne claro/escuro:</p><button class="btn" id="theme2">Alternar tema</button></div></div></section>
+
+<section id="vscode" class="wrap reveal"><h2>VS Code — Meu ambiente de desenvolvimento</h2>
+<p>O Visual Studio Code é um editor com destaque de sintaxe, autocompletar, identificação de erros, terminal integrado, organização de pastas e extensões. As extensões adicionam recursos (como pré-visualizar páginas ao vivo, formatar e organizar código); aqui são descritas em geral, sem afirmar o uso de alguma específica.</p>
+<div class="vs"><aside><b>EXPLORER</b><pre>projeto-web/
+├ index.html
+├ css/
+│ └ style.css
+├ js/
+│ └ script.js
+├ images/
+└ svg/</pre></aside><main><pre><code data-hl="html">&lt;h1&gt;Olá&lt;/h1&gt;
+&lt;script src="js/script.js"&gt;&lt;/script&gt;</code></pre><div class="term">$ dart run examples.dart<br>Terminal integrado ▮</div></main></div>
+<div class="grid"><div class="card"><b>index.html</b> — página principal.</div><div class="card"><b>css/</b> — estilos (style.css).</div><div class="card"><b>js/</b> — interações (script.js).</div><div class="card"><b>images/</b> e <b>svg/</b> — imagens e gráficos vetoriais.</div></div></section>
+
+<section id="github" class="wrap reveal"><h2>GitHub — Organização e compartilhamento de projetos</h2>
+<p><b>Demonstração didática</b> (sem conexão real). Um repositório guarda os arquivos do projeto; cada <b>commit</b> registra uma versão no histórico, permitindo recuperar alterações e compartilhar o código.</p>
+<div class="card"><div class="steps" id="gitSteps"></div><pre class="repo">📁 interface-web  (main)
+ ├ index.html      Primeira versão do projeto
+ ├ css/style.css   Primeira versão do projeto
+ └ js/main.js      Primeira versão do projeto</pre></div>
+<div class="code"><button class="copy">Copiar</button><pre><code data-hl="sh">git init                      # cria o repositório local
+git add .                     # prepara todos os arquivos
+git commit -m "Primeira versão do projeto"   # registra a versão
+git branch -M main            # nomeia o ramo principal
+git remote add origin URL_DO_REPOSITORIO     # liga ao GitHub
+git push -u origin main       # envia o projeto</code></pre></div></section>
+
+<section id="localhost" class="wrap reveal"><h2>Localhost — Testando antes de publicar</h2>
+<p>Localhost é o próprio computador (IP <b>127.0.0.1</b>) funcionando como servidor. Permite testar no navegador, ver erros e atualizações sem publicar na internet. Endereço e porta dependem do servidor usado (ex.: <code>http://localhost:5500</code>).</p>
+<div class="card"><div class="flow2"><div class="node">🌐 Navegador<br><small>localhost:5500</small></div><div class="wire"><i id="pkt"></i></div><div class="node">🖥️ Servidor local</div></div><button class="btn" id="reqBtn">Enviar requisição</button><pre id="reqLog" class="term">Aguardando…</pre></div></section>
+
+<section id="formspree" class="wrap reveal"><h2>Formspree — Conectando formulários ao usuário</h2>
+<p>O Formspree recebe os dados de formulários HTML e os encaminha ao destino configurado, sem Backend próprio. Você cria o formulário, define o <code>action</code> com o endpoint fornecido e recebe as respostas. Caminho: <b>Visitante → Formulário HTML → Formspree → Destino</b>.</p>
+<div class="card"><form id="contact" novalidate><label>Endpoint do Formspree (opcional) <input id="endpoint" placeholder="https://formspree.io/f/SEU_ID"></label><input name="nome" placeholder="Nome" required><input name="email" type="email" placeholder="E-mail" required><input name="assunto" placeholder="Assunto" required><textarea name="mensagem" placeholder="Mensagem" required></textarea><button class="btn primary">Enviar</button><p id="cMsg" class="info"></p></form></div></section>
+
+<section id="backend" class="wrap reveal"><h2>Backend — A lógica por trás das aplicações</h2>
+<p>Backend é a parte interna: lógica, processamento e regras. O Frontend mostra a interface; o Backend recebe dados, processa e responde. <b>Dart</b> permite variáveis, tipos, operadores, condições, repetições e funções.</p>
+<div class="two"><div class="code"><button class="copy">Copiar</button><pre><code data-hl="dart">// Variáveis e tipos
+int numero = 7;
+String nome = 'Ana';
+// Condição
+String parOuImpar(int n) {
+  if (n % 2 == 0) { return 'par'; }
+  return 'ímpar';
+}
+// Repetição
+for (var i = 1; i &lt;= 3; i++) {
+  print(parOuImpar(i));
+}</code></pre></div>
+<div class="card"><h3>Par ou ímpar</h3><input id="num" type="number" placeholder="Digite um número"><button class="btn primary" id="chk">Verificar</button><p id="numOut" class="info"></p><small>Nota: aqui o <b>JavaScript</b> reproduz a lógica apenas para demonstração; o código Dart roda separadamente (<code>dart/examples.dart</code>).</small></div></div></section>
+
+<section id="integracao" class="wrap reveal"><h2>Frontend e Backend: como trabalham juntos</h2>
+<p>O usuário age na interface (Frontend), que envia uma requisição ao Backend; este processa e devolve uma resposta exibida na tela. HTML, CSS, JavaScript e Dart assumem papéis diferentes conforme a arquitetura.</p>
+<div class="card"><ol id="flow" class="flow"></ol><button class="btn primary" id="flowBtn">Enviar informação</button></div></section>
+
+<section id="conclusao" class="wrap reveal"><h2>Mais do que aprender códigos, aprender a construir</h2>
+<p>A disciplina de Desenvolvimento de Interface Web proporcionou uma visão mais ampla sobre a criação de sites e aplicações, com diferentes linguagens, ferramentas, serviços e funcionalidades. Desenvolver um site envolve estruturar conteúdos, construir identidade visual, implementar funcionalidades, criar animações, testar e organizar arquivos e códigos. Esses conhecimentos são uma base importante para a formação no curso Técnico em Informática e para projetos futuros.</p></section>
+<footer><div class="grad sign">Por Brayan Nascimento Santos</div><small>Portfólio — Desenvolvimento de Interface Web · Técnico em Informática</small></footer>
+<button id="top" class="btn">↑</button>
+<script src="js/main.js"></script><script src="js/interactions.js"></script><script src="js/demonstrations.js"></script><script src="js/details.js"></script>
+</body></html>
